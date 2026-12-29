@@ -10,12 +10,12 @@ inside your package.
 - Pest (feature, unit, architecture) running on Orchestra Testbench
 - A workbench app in `workbench/` for manual poking and test fixtures
 - Larastan level 9, Rector, Laravel Pint and a 100% type-coverage gate
-- One GitHub Actions workflow covering PHP 8.3/8.4 × Laravel 12/13
+- One GitHub Actions workflow covering PHP 8.4/8.5 × Laravel 12/13
 - `AGENTS.md`, `CLAUDE.md` and a package-development skill for Laravel Boost and agent harnesses
 
 ## Before you start
 
-- PHP `^8.3` and Composer 2
+- PHP `^8.4` and Composer 2
 - Git
 - A vendor name (the left half of `vendor/package`, lowercase, e.g. `acme`)
 
@@ -168,10 +168,8 @@ Packagist needs a stable tag (`v1.0.0`, `v0.1.0`, …) before `composer require`
 
 ## CI
 
-The workflow in `.github/workflows/ci.yml` runs on pull requests only and covers PHP 8.3/8.4 with
-Laravel 12/13, executing the same five `composer` scripts as `qa`. Composer resolves Pest 5 where
-the platform allows it and Pest 4 on PHP 8.3; both majors are inside the constraint range, so CI is
-the place that proves the PHP 8.3 combination.
+The workflow in `.github/workflows/ci.yml` runs on pull requests only and covers PHP 8.4/8.5 with
+Laravel 12/13, executing the same five `composer` scripts as `qa`. Pest 5 is used on both legs.
 
 Run `composer qa` locally before opening the pull request — it is the same gate.
 
