@@ -3,7 +3,7 @@
 [![CI](https://github.com/juaniquillo/laravel-package-template/actions/workflows/ci.yml/badge.svg)](https://github.com/juaniquillo/laravel-package-template/actions/workflows/ci.yml)
 [![Latest Version](https://img.shields.io/github/release/juaniquillo/laravel-package-template.svg)](https://github.com/juaniquillo/laravel-package-template/releases)
 [![License](https://img.shields.io/github/license/juaniquillo/laravel-package-template.svg)](LICENSE.md)
-[![PHP](https://img.shields.io/badge/php-%5E8.3-777bb4.svg)](https://www.php.net)
+[![PHP](https://img.shields.io/badge/php-%5E8.4-777bb4.svg)](https://www.php.net)
 [![Laravel](https://img.shields.io/badge/laravel-12%7C13-ff2d20.svg)](https://laravel.com)
 
 <!-- template:start -->
@@ -34,7 +34,7 @@ composer qa
 
 ## Requirements
 
-- PHP `^8.3`
+- PHP `^8.4`
 - Laravel `12` or `13` (used by Testbench; the package itself only requires `illuminate/contracts` and `illuminate/support`)
 
 ## Installation

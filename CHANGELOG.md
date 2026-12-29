@@ -5,7 +5,12 @@ All notable changes to `laravel-package-template` will be documented in this fil
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.2.0] - 2026-12-29
+
+### Changed (breaking)
+
+- Requires PHP `^8.4` (PHP 8.3 is no longer supported).
+- CI matrix runs PHP 8.4/8.5; Rector uses the PHP 8.4 rule set.
 
 ## [0.1.3] - 2026-11-19
 
